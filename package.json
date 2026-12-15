@@ -52,5 +52,10 @@
     "react": ">=18",
     "react-dom": ">=18"
   },
-  "sideEffects": false
+  "sideEffects": false,
+  "pnpm": {
+    "overrides": {
+      "vite@>=7.0.0 <7.3.8": "^7.3.8"
+    }
+  }
 }
